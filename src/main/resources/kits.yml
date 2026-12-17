@@ -1,0 +1,18 @@
+kits:
+  start:
+    name: "&aStart"
+    icon: IRON_PICKAXE
+    cooldown: -1        # -1 = tylko raz
+    permission: ""
+    items:
+      - "IRON_SWORD:1"
+      - "IRON_PICKAXE:1"
+      - "COOKED_BEEF:32"
+  dzienny:
+    name: "&6Dzienny"
+    icon: GOLDEN_APPLE
+    cooldown: 86400     # sekundy
+    permission: ""
+    items:
+      - "GOLDEN_APPLE:2"
+      - "COOKED_BEEF:16"

@@ -1,0 +1,62 @@
+# anarchia-autorskicore - konfiguracja
+prefix: "&8[&cAnarchia&8] &7"
+
+tp:
+  delay: 3            # sekundy odliczania przed teleportacja (0 = od razu)
+  request-timeout: 60
+
+homes:
+  default-limit: 3
+  max-limit-permissions: 20   # uprawnienia anarchia.core.homes.<liczba>
+
+afk:
+  minutes: 5
+
+repair:
+  cooldown: 60        # sekundy, ominiecie: anarchia.core.tp.bypass
+
+hearts:
+  max-extra: 10       # maksymalna liczba dodatkowych serc
+  cost-material: DIAMOND
+  cost-amount: 8      # koszt jednego serca
+
+vanish:
+  display-rank: gracz   # ranga widoczna dla innych, gdy jestes pod vanishem (potem wraca twoja)
+
+kowal:
+  cost-material: IRON_INGOT
+  hand-cost: 4      # koszt naprawy przedmiotu w rece
+  all-cost: 12      # koszt naprawy calego ekwipunku
+
+ranks:
+  gracz:
+    prefix: "&7"
+  vip:
+    prefix: "&6[VIP] &e"
+  admin:
+    prefix: "&4[Admin] &c"
+
+info:
+  pomoc:
+    - "&8&m---------&r &cPomoc &8&m---------"
+    - "&c/poradnik &7- jak zaczac"
+    - "&c/domki &7- twoje domki, &c/sethome&7, &c/home"
+    - "&c/tpa &7- teleportacja do gracza"
+    - "&c/zestawy &7- odbieraj zestawy"
+    - "&c/statystyki&7, &c/topka &7- statystyki i ranking"
+    - "&c/settings &7- ustawienia"
+  poradnik:
+    - "&8&m---------&r &cPoradnik &8&m---------"
+    - "&71. Ustaw domek: &c/sethome"
+    - "&72. Odbierz zestaw startowy: &c/zestawy"
+    - "&73. Wymieniaj sie z graczami i zdobywaj serca: &c/sklepzaserca"
+    - "&74. Wiecej: &c/pomoc"
+  zmiany:
+    - "&8&m---------&r &cZmiany &8&m---------"
+    - "&a+ &7Pierwsza wersja core: domki, tpa, zestawy, vanish, serca, statystyki"
+  rangi:
+    - "&8&m---------&r &cRangi &8&m---------"
+    - "&6VIP &7- wiecej domkow i zestawy"
+    - "&7Szczegoly ustaw w config.yml (info.rangi)."
+  discord:
+    - "&7Dolacz do nas: &chttps://discord.gg/twoj-link"

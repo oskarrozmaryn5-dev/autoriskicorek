@@ -1,0 +1,219 @@
+name: anarchia-autorskicore
+version: '${version}'
+main: pl.anarchia.core.Core
+api-version: '1.21'
+description: Autorski core serwera (domki, tpa, zestawy, vanish, serca, ranga, statystyki i inne)
+authors: [xSlodziaczekk]
+
+commands:
+  home:
+    aliases: [dom]
+    description: Teleportacja do domku
+  sethome:
+    description: Ustaw domek
+  delhome:
+    description: Usun domek
+  domki:
+    aliases: [homes]
+    description: Lista domkow
+  tpa:
+    description: Prosba o teleportacje
+  tpaccept:
+    description: Zaakceptuj prosbe o teleportacje
+  tpdeny:
+    description: Odrzuc prosbe o teleportacje
+  spawn:
+    description: Teleportacja na spawn
+  setspawn:
+    description: Ustaw spawn
+  tp:
+    description: Teleportacja administracyjna
+  msg:
+    aliases: [tell, w, pm]
+    description: Prywatna wiadomosc
+  reply:
+    aliases: [r]
+    description: Odpowiedz na wiadomosc
+  ignoruj:
+    aliases: [ignore]
+    description: Ignoruj gracza
+  kosz:
+    aliases: [trash, smietnik]
+    description: Otworz kosz
+  kowadlo:
+    aliases: [anvil]
+    description: Otworz kowadlo
+  repair:
+    aliases: [napraw]
+    description: Napraw przedmiot w rece
+  repairall:
+    aliases: [naprawwszystko]
+    description: Napraw caly ekwipunek
+  fly:
+    description: Wlacz/wylacz latanie
+  gamma:
+    description: Wlacz/wylacz noktowizje
+  vanish:
+    aliases: [v]
+    description: Niewidzialnosc
+  afk:
+    description: Przelacz AFK
+  zestawy:
+    aliases: [zestaw, kit, kits]
+    description: Zestawy
+  settings:
+    aliases: [ustawienia]
+    description: Ustawienia gracza
+  statystyki:
+    aliases: [stats, stat]
+    description: Statystyki gracza
+  topka:
+    aliases: [top]
+    description: Ranking graczy
+  ranga:
+    description: Nadaj range graczowi
+  serca:
+    description: Ustaw liczbe dodatkowych serc
+  sklepzaserca:
+    description: Sklep z sercami
+  rangi:
+    description: Informacje o rangach
+  pomoc:
+    description: Pomoc
+  poradnik:
+    description: Poradnik dla nowych graczy
+  zmiany:
+    aliases: [changelog]
+    description: Lista zmian
+  wersja:
+    description: Wersja core
+  discord:
+    aliases: [dc]
+    description: Link do Discorda
+
+  ban:
+    description: Zbanuj gracza
+  tempban:
+    description: Czasowy ban
+  unban:
+    description: Odbanuj gracza
+  mute:
+    description: Wycisz gracza
+  tempmute:
+    description: Czasowe wyciszenie
+  unmute:
+    description: Odcisz gracza
+  kick:
+    description: Wyrzuc gracza
+  check:
+    description: Sprawdz gracza
+  heal:
+    aliases: [ulecz]
+    description: Ulecz gracza
+  feed:
+    aliases: [nakarm]
+    description: Nakarm gracza
+  god:
+    description: Tryb boga
+  gm:
+    aliases: [gamemode]
+    description: Zmien tryb gry
+  speed:
+    description: Predkosc
+  clear:
+    aliases: [wyczysc]
+    description: Wyczysc ekwipunek
+  invsee:
+    description: Podglad ekwipunku
+  endersee:
+    aliases: [ec]
+    description: Podglad enderchesta
+  tphere:
+    aliases: [s]
+    description: Przyciagnij gracza
+  broadcast:
+    aliases: [bc, ogloszenie]
+    description: Ogloszenie
+  clearchat:
+    aliases: [cc]
+    description: Wyczysc czat
+
+  wymiana:
+    aliases: [trade]
+    description: Wymiana przedmiotow z graczem
+  report:
+    description: Zglos gracza administracji
+  helpop:
+    description: Napisz do administracji
+  reports:
+    description: Lista zgloszen (administracja)
+  kowal:
+    description: Kowal - naprawa przedmiotow
+
+permissions:
+  anarchia.core.fly:
+    default: op
+  anarchia.core.gamma:
+    default: true
+  anarchia.core.vanish:
+    default: op
+  anarchia.core.vanish.see:
+    default: op
+  anarchia.core.repair:
+    default: op
+  anarchia.core.repairall:
+    default: op
+  anarchia.core.kowadlo:
+    default: op
+  anarchia.core.tp:
+    default: op
+  anarchia.core.tp.bypass:
+    default: op
+  anarchia.core.setspawn:
+    default: op
+  anarchia.core.rank:
+    default: op
+  anarchia.core.serca:
+    default: op
+  anarchia.core.msg.bypass:
+    default: op
+  anarchia.core.admin.ban:
+    default: op
+  anarchia.core.admin.tempban:
+    default: op
+  anarchia.core.admin.unban:
+    default: op
+  anarchia.core.admin.mute:
+    default: op
+  anarchia.core.admin.tempmute:
+    default: op
+  anarchia.core.admin.unmute:
+    default: op
+  anarchia.core.admin.kick:
+    default: op
+  anarchia.core.admin.check:
+    default: op
+  anarchia.core.admin.heal:
+    default: op
+  anarchia.core.admin.feed:
+    default: op
+  anarchia.core.admin.god:
+    default: op
+  anarchia.core.admin.gm:
+    default: op
+  anarchia.core.admin.speed:
+    default: op
+  anarchia.core.admin.clear:
+    default: op
+  anarchia.core.admin.invsee:
+    default: op
+  anarchia.core.admin.endersee:
+    default: op
+  anarchia.core.admin.tphere:
+    default: op
+  anarchia.core.admin.broadcast:
+    default: op
+  anarchia.core.admin.clearchat:
+    default: op
+  anarchia.core.staff:
+    default: op
